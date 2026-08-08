@@ -1,0 +1,36 @@
+/* ===== THEME VARIABLES ===== */
+
+:root{
+  --background:#f4f7fc;
+  --surface:#ffffff;
+  --text:#111827;
+  --heading:#1e3a8a;
+  --navbar:#ffffff;
+  --card:#ffffff;
+  --border:#e5e7eb;
+  --shadow:0 6px 20px rgba(0,0,0,.08);
+}
+
+body.dark{
+  --background:#0f172a;
+  --surface:#1e293b;
+  --text:#f8fafc;
+  --heading:#60a5fa;
+  --navbar:#111827;
+  --card:#1e293b;
+  --border:#334155;
+  --shadow:0 6px 20px rgba(0,0,0,.35);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:var(--background);
+  color:var(--text);
+  font-family:Arial, Helvetica, sans-serif;
+  transition:.35s;
+}

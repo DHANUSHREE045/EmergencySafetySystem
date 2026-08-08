@@ -1,0 +1,28 @@
+.stats-card{
+    background:var(--card);
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:var(--shadow);
+    transition:.3s;
+    color:var(--text);
+}
+
+.stats-card:hover{
+    transform:translateY(-5px);
+}
+
+.stats-icon{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.stats-card h3{
+    color:var(--text);
+    margin-bottom:10px;
+}
+
+.stats-card h1{
+    color:var(--heading);
+    font-size:42px;
+}

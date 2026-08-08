@@ -1,0 +1,84 @@
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  z-index: 998;
+}
+
+.sidebar-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 280px;
+  height: 100vh;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  transition: 0.35s ease;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border);
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar-header {
+  padding: 20px;
+  background: var(--navbar);
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.close-icon {
+  cursor: pointer;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.close-icon:hover {
+  color: #2563eb;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 14px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.25s;
+  font-weight: 500;
+}
+
+.sidebar nav a:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.sidebar hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid var(--border);
+}
